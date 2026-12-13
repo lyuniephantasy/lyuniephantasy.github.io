@@ -4,9 +4,9 @@
   "complete": false,
   "inventoryCoverage": "Complete file inventory. Linked release entries include prior recorded source matches; creator archive entries link to official creator pages, not specific release posts. Pending entries are provisional filename-based groups.",
   "fileCount": 1108,
-  "linkedFileCount": 392,
-  "archiveFileCount": 417,
-  "pendingFileCount": 299,
+  "linkedFileCount": 412,
+  "archiveFileCount": 406,
+  "pendingFileCount": 290,
   "items": [
     {
       "name": "Andrew's Pose Player",
@@ -96,7 +96,10 @@
         "atticwindowatdawn_TinyIndoorGarden.package"
       ],
       "creditStatus": "linked",
-      "fileCount": 7
+      "fileCount": 7,
+      "builds": [
+        "lyunie's dream apartment"
+      ]
     },
     {
       "name": "Unplugged",
@@ -132,7 +135,10 @@
         "channel4sims - guitar wall hanging deco.package"
       ],
       "creditStatus": "linked",
-      "fileCount": 3
+      "fileCount": 3,
+      "builds": [
+        "lyunie's dream apartment"
+      ]
     },
     {
       "name": "Guitar Gibson Les Paul",
@@ -407,7 +413,10 @@
         "[KKB'sMM]Citrus Room- Wooden tree clutter ver.2.package"
       ],
       "creditStatus": "linked",
-      "fileCount": 40
+      "fileCount": 40,
+      "builds": [
+        "lyunie's dream apartment"
+      ]
     },
     {
       "name": "Core Library",
@@ -494,7 +503,10 @@
         "NUNS_wallbigcross_pplm.package"
       ],
       "creditStatus": "linked",
-      "fileCount": 20
+      "fileCount": 20,
+      "builds": [
+        "lyunie's dream apartment"
+      ]
     },
     {
       "name": "Get to Church Stuff Pack",
@@ -923,7 +935,10 @@
         "simdertalia_religiousconversions_ninthwave2to4_madonnaandchildstatue.package"
       ],
       "creditStatus": "linked",
-      "fileCount": 7
+      "fileCount": 7,
+      "builds": [
+        "lyunie's dream apartment"
+      ]
     },
     {
       "name": "Contemporary Haven",
@@ -1192,11 +1207,10 @@
         "CandySims4-AllinOneComputer.package",
         "CandySims4-EssentialsHolder.package",
         "CandySims4-LoveSongHeadset.package",
-        "CandySims4-MountainBooks.package",
-        "CandySims4-SimplePlant.package"
+        "CandySims4-MountainBooks.package"
       ],
       "creditStatus": "archive",
-      "fileCount": 5
+      "fileCount": 4
     },
     {
       "name": "cemeterybrat — additional installed CC",
@@ -1287,27 +1301,6 @@
       "fileCount": 16
     },
     {
-      "name": "myshunosun — additional installed CC",
-      "creator": "myshunosun",
-      "category": "Build & Buy",
-      "subcategory": "Other",
-      "url": "",
-      "creatorUrl": "https://www.patreon.com/cw/myshunosun/home",
-      "essential": false,
-      "included": [
-        "myshunosun-2023-simmify-part-2-book-clutter-1.package",
-        "myshunosun-2023-simmify-part-2-book-clutter-2.package",
-        "myshunosun-2023-simmify-part-2-concrete-shelf.package",
-        "myshunosun-2023-simmify-part-2-floor-lamp.package",
-        "myshunosun-2023-simmify-part-2-framed-poster.package",
-        "myshunosun-2023-simmify-part-2-potted-palm.package",
-        "myshunosun-2023-simmify-part-2-succulent.package",
-        "myshunosun-2023-simmify-part-2-upright-piano.package"
-      ],
-      "creditStatus": "archive",
-      "fileCount": 8
-    },
-    {
       "name": "NICKNAME — unlinked installed files",
       "creator": "NICKNAME (filename attribution)",
       "category": "Build & Buy",
@@ -1331,25 +1324,10 @@
       "creatorUrl": "https://www.patreon.com/pierisim/sitemap",
       "essential": false,
       "included": [
-        "Pierisim_DAVID_apartment_part1_MERGED.package",
-        "Pierisim_DAVID_apartment_part3_MERGED.package"
+        "Pierisim_DAVID_apartment_part1_MERGED.package"
       ],
       "creditStatus": "archive",
-      "fileCount": 2
-    },
-    {
-      "name": "plutosims — unlinked installed files",
-      "creator": "plutosims (filename attribution)",
-      "category": "Build & Buy",
-      "subcategory": "Other",
-      "url": "",
-      "essential": false,
-      "included": [
-        "plutosims_TurnItUp_part1.package",
-        "plutosims_TurnItUp_part2.package"
-      ],
-      "creditStatus": "pending",
-      "fileCount": 2
+      "fileCount": 1
     },
     {
       "name": "Sierra The Simmer — additional installed CC",
@@ -1375,11 +1353,10 @@
       "creatorUrl": "https://www.patreon.com/Tamsie/collections",
       "essential": false,
       "included": [
-        "[Tamsie]CozyBed.package",
         "[Tamsie]DollHouse_and_DollHouseLamp(TinyTales)_MERGED.package"
       ],
       "creditStatus": "archive",
-      "fileCount": 2
+      "fileCount": 1
     },
     {
       "name": "Unidentified files — Other",
@@ -1389,7 +1366,6 @@
       "url": "",
       "essential": false,
       "included": [
-        "BeWaterBottle.package",
         "CarvedStoneNicheLamp.package",
         "CarvedWoodTray.package",
         "CrescentLoungeDaybed.package",
@@ -1397,12 +1373,9 @@
         "GlasCandle.package",
         "HangingShelf.package",
         "HARRIE_Coastal_Part_Eight_MERGED.package",
-        "HeraSims_Cocoon Office desk chair.package",
-        "heybrine_cozy_nook_pack_merged.package",
         "HoneyCup.package",
         "InnerCircleRug.package",
         "LBB_GranniesCookbook_17-11-2025.package",
-        "linacherie - max20 somfy living sofa rc.package",
         "MellowMoodsBooks.package",
         "MellowMoodsCandelabra.package",
         "MellowMoodsCloset.package",
@@ -1410,7 +1383,6 @@
         "MellowMoodsDiningTable.package",
         "MellowMoodsStool.package",
         "MoodCandles.package",
-        "Music ?orner Pack by MAX20.package",
         "necrodog-broadcast-tuning.package",
         "necrodog-functional-drums-2023.package",
         "necrodog-functional-handpan-2023.package",
@@ -1422,19 +1394,17 @@
         "Opuwanoo_BG_BigIronCross.package",
         "Oriental Rug.package",
         "PreachingBuddha.package",
-        "s1mlxnxs - aesthetic posters.package",
         "SensesDiffuser .package",
         "SisalCushionTable.package",
         "SmallFlowerVases.package",
         "TallVase.package",
         "TeaHoneyPlate.package",
         "[SIMSIBOY]SimCore_PortableEdition.package",
-        "[SN902]GrungePosters_0111.package",
         "[W] Orcaella Microphone.package",
         "[xsavannahx987]Fairy Tale Single Bed.package"
       ],
       "creditStatus": "pending",
-      "fileCount": 43
+      "fileCount": 36
     },
     {
       "name": "WistfulSpaces — unlinked installed files",
@@ -2915,6 +2885,206 @@
       ],
       "creditStatus": "pending",
       "fileCount": 2
+    },
+    {
+      "name": "Simple Plant",
+      "creator": "CandySims4",
+      "category": "Build & Buy",
+      "subcategory": "Decorations",
+      "url": "https://www.patreon.com/candysims4/posts/cc-drop-march-153497182",
+      "essential": false,
+      "included": [
+        "CandySims4-SimplePlant.package"
+      ],
+      "creditStatus": "linked",
+      "fileCount": 1,
+      "builds": [
+        "lyunie's dream apartment"
+      ]
+    },
+    {
+      "name": "Cocoon Office Desk Chair",
+      "creator": "HeraSims",
+      "category": "Build & Buy",
+      "subcategory": "Furniture",
+      "url": "https://www.curseforge.com/sims4/build-buy/cocoon-office-desk-chair",
+      "essential": false,
+      "included": [
+        "HeraSims_Cocoon Office desk chair.package"
+      ],
+      "creditStatus": "linked",
+      "fileCount": 1,
+      "builds": [
+        "lyunie's dream apartment"
+      ]
+    },
+    {
+      "name": "Cozy Nook Collection",
+      "creator": "heybrine",
+      "category": "Build & Buy",
+      "subcategory": "Furniture",
+      "url": "https://www.patreon.com/HeyBrine/posts/cozy-nook-95871828",
+      "essential": false,
+      "included": [
+        "heybrine_cozy_nook_pack_merged.package"
+      ],
+      "creditStatus": "linked",
+      "fileCount": 1,
+      "builds": [
+        "lyunie's dream apartment"
+      ]
+    },
+    {
+      "name": "Comfy Living Sofa Recolors",
+      "creator": "Lina-Cherie",
+      "category": "Build & Buy",
+      "subcategory": "Furniture",
+      "url": "https://lina-cherie.tumblr.com/post/796037301540192256/ts4-comfy-livining-sofa-recolors",
+      "essential": false,
+      "included": [
+        "linacherie - max20 somfy living sofa rc.package"
+      ],
+      "creditStatus": "linked",
+      "fileCount": 1,
+      "builds": [
+        "lyunie's dream apartment"
+      ]
+    },
+    {
+      "name": "Music Corner Pack",
+      "creator": "MAX20",
+      "category": "Build & Buy",
+      "subcategory": "Furniture",
+      "url": "https://www.curseforge.com/sims4/build-buy/music-corner-pack",
+      "essential": false,
+      "included": [
+        "Music ?orner Pack by MAX20.package"
+      ],
+      "creditStatus": "linked",
+      "fileCount": 1,
+      "builds": [
+        "lyunie's dream apartment"
+      ]
+    },
+    {
+      "name": "Simmify Music Nook Part 2",
+      "creator": "myshunosun",
+      "category": "Build & Buy",
+      "subcategory": "Furniture",
+      "url": "https://www.patreon.com/myshunosun/posts/simmify-music-2-79343106",
+      "essential": false,
+      "included": [
+        "myshunosun-2023-simmify-part-2-book-clutter-1.package",
+        "myshunosun-2023-simmify-part-2-book-clutter-2.package",
+        "myshunosun-2023-simmify-part-2-concrete-shelf.package",
+        "myshunosun-2023-simmify-part-2-floor-lamp.package",
+        "myshunosun-2023-simmify-part-2-framed-poster.package",
+        "myshunosun-2023-simmify-part-2-potted-palm.package",
+        "myshunosun-2023-simmify-part-2-succulent.package",
+        "myshunosun-2023-simmify-part-2-upright-piano.package"
+      ],
+      "creditStatus": "linked",
+      "fileCount": 8,
+      "builds": [
+        "lyunie's dream apartment"
+      ]
+    },
+    {
+      "name": "DAVID's Apartment Part 3",
+      "creator": "Pierisim",
+      "category": "Build & Buy",
+      "subcategory": "Furniture",
+      "url": "https://www.patreon.com/pierisim/posts/davids-apartment-83235974",
+      "essential": false,
+      "included": [
+        "Pierisim_DAVID_apartment_part3_MERGED.package"
+      ],
+      "creditStatus": "linked",
+      "fileCount": 1,
+      "builds": [
+        "lyunie's dream apartment"
+      ]
+    },
+    {
+      "name": "Turn It Up – Simlish Music Posters",
+      "creator": "plutosims",
+      "category": "Build & Buy",
+      "subcategory": "Decorations",
+      "url": "https://www.patreon.com/plutosims/posts/turn-it-up-music-137154238",
+      "essential": false,
+      "included": [
+        "plutosims_TurnItUp_part1.package",
+        "plutosims_TurnItUp_part2.package"
+      ],
+      "creditStatus": "linked",
+      "fileCount": 2,
+      "builds": [
+        "lyunie's dream apartment"
+      ]
+    },
+    {
+      "name": "Aesthetic Posters",
+      "creator": "s1mlxnxs",
+      "category": "Build & Buy",
+      "subcategory": "Decorations",
+      "url": "https://www.curseforge.com/sims4/build-buy/aesthetic-posters",
+      "essential": false,
+      "included": [
+        "s1mlxnxs - aesthetic posters.package"
+      ],
+      "creditStatus": "linked",
+      "fileCount": 1,
+      "builds": [
+        "lyunie's dream apartment"
+      ]
+    },
+    {
+      "name": "Grunge Posters Art",
+      "creator": "SN902",
+      "category": "Build & Buy",
+      "subcategory": "Decorations",
+      "url": "https://www.curseforge.com/sims4/build-buy/grunge-posters-art",
+      "essential": false,
+      "included": [
+        "[SN902]GrungePosters_0111.package"
+      ],
+      "creditStatus": "linked",
+      "fileCount": 1,
+      "builds": [
+        "lyunie's dream apartment"
+      ]
+    },
+    {
+      "name": "Cozy Bed",
+      "creator": "Tamsie",
+      "category": "Build & Buy",
+      "subcategory": "Furniture",
+      "url": "https://www.patreon.com/Tamsie/posts/cozy-bed-public-139873304",
+      "essential": false,
+      "included": [
+        "[Tamsie]CozyBed.package"
+      ],
+      "creditStatus": "linked",
+      "fileCount": 1,
+      "builds": [
+        "lyunie's dream apartment"
+      ]
+    },
+    {
+      "name": "Mellow Moods",
+      "creator": "The Clutter Cat",
+      "category": "Build & Buy",
+      "subcategory": "Decorations",
+      "url": "https://www.patreon.com/thecluttercat/posts/mellowmoods-72744495",
+      "essential": false,
+      "included": [
+        "BeWaterBottle.package"
+      ],
+      "creditStatus": "linked",
+      "fileCount": 1,
+      "builds": [
+        "lyunie's dream apartment"
+      ]
     }
   ]
 }
